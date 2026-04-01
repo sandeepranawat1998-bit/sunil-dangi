@@ -1,0 +1,41 @@
+# sunil-dangi
+nnnnn
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Security Alert</title>
+  <style>
+    body {
+      background-color: black;
+      color: red;
+      text-align: center;
+      font-family: Arial, sans-serif;
+      padding-top: 100px;
+    }
+    h1 { font-size: 45px; }
+    p { font-size: 22px; }
+  </style>
+</head>
+<body>
+
+<h1>⚠️ SECURITY ALERT ⚠️</h1>
+<p>Your phone has been hacked!</p>
+<p>All your data, contacts, and messages are being transferred...</p>
+<p id="countdown"></p>
+
+<script>
+let i = 10;
+let countdown = document.getElementById("countdown");
+
+let timer = setInterval(function() {
+  countdown.innerHTML = "Deleting data in " + i + " seconds...";
+  i--;
+  if (i < 0) {
+    clearInterval(timer);
+    document.body.innerHTML = "<h1 style='color:lime'>😂 APRIL FOOL 😂<br><br>Got you Sunil Dangi!</h1>";
+  }
+}, 1000);
+</script>
+
+</body>
+</html>
